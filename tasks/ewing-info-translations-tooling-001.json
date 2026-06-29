@@ -1,0 +1,32 @@
+{
+  "id": "ewing-info-translations-tooling-001",
+  "title": "Content JSON schemas + CI structural check + minimal source re-fetch",
+  "project": "ewing-info-translations",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma",
+    "tooling"
+  ],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. Machine-checkable schemas and CI keep the allow-list, glossary, disclaimer, provenance, and four sign-offs structurally enforced.",
+  "objective": "Add content JSON schemas and a CI structural check for the allow-list, glossary, disclaimer, provenance, and review (incl. the four sign-offs), plus a minimal source re-fetch utility.",
+  "acceptanceCriteria": [
+    "Content JSON schemas defined for allow-list, glossary, disclaimer, provenance, and review (including the four required sign-offs)",
+    "CI structural check fails if any of the four sign-offs, the disclaimer, the attribution/non-endorsement, or provenance is absent or malformed",
+    "A minimal source re-fetch utility retrieves an allow-listed source and recomputes its snapshot hash",
+    "pnpm build/test/lint and the CI check pass green on a sample fixture set"
+  ],
+  "output": "schemas/ + .github/workflows/content-check.yml + scripts/refetch-source",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

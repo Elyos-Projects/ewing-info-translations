@@ -1,0 +1,32 @@
+{
+  "id": "ewing-info-translations-disclaimer-001",
+  "title": "Disclaimer library: \"Not medical advice; consult your care team\" + non-endorsement (target language)",
+  "project": "ewing-info-translations",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma",
+    "disclaimer"
+  ],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. The disclaimer framing is itself patient-facing and high-stakes, so the target-language wording must be approved by an oncologist and a patient advocate.",
+  "objective": "Create a target-language disclaimer-library entry pairing an \"Informational, not medical advice; consult your care team\" notice with a source non-endorsement notice, approved by an oncologist and a patient advocate.",
+  "acceptanceCriteria": [
+    "Target-language \"Informational, not medical advice; consult your care team\" notice plus a source non-endorsement notice are drafted",
+    "Both are approved by a credentialed oncologist and a patient advocate (framing is patient-facing and high-stakes)",
+    "Stored in disclaimers/<lang>.yaml with the approving reviewers recorded",
+    "Entry validates against the content schema and passes CI structural checks"
+  ],
+  "output": "disclaimers/<lang>.yaml",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

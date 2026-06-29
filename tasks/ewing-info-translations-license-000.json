@@ -1,0 +1,31 @@
+{
+  "id": "ewing-info-translations-license-000",
+  "title": "BLOCKING: confirm translation/derivative permission + exact attribution/non-endorsement/disclaimer wording for first source",
+  "project": "ewing-info-translations",
+  "type": "research",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma",
+    "licensing"
+  ],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. This is the BLOCKING prerequisite of translate-001: no drafting may begin until the chosen source's translation permission and exact required wording are confirmed in writing.",
+  "objective": "For the specific document chosen for translate-001, confirm and record in writing on its allow-list entry that translation/derivative works are permitted and the exact attribution, non-endorsement, and disclaimer wording required.",
+  "acceptanceCriteria": [
+    "For the specific document chosen for translate-001, confirm and record in writing on its allow-list entry: (a) terms permit translation/derivative works, (b) the exact attribution + non-endorsement wording, and (c) the exact disclaimer wording required (verbatim)",
+    "If any of (a)-(c) cannot be confirmed, the document is rejected and a different allow-listed, translation-permitted source is selected",
+    "translate-001 must not start until this check passes"
+  ],
+  "output": "sources/allow-list.yaml (updated entry for the chosen document) + review/license-000-decision.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

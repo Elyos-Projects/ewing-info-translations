@@ -1,0 +1,32 @@
+{
+  "id": "ewing-info-translations-license-001",
+  "title": "Per-deliverable license & attribution check procedure",
+  "project": "ewing-info-translations",
+  "type": "research",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma",
+    "licensing"
+  ],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. A repeatable per-deliverable license gate enforces attribution, non-endorsement, disclaimer, and source-compatible licensing on every output.",
+  "objective": "Document a repeatable per-deliverable procedure that verifies source permission, required attribution/non-endorsement/verbatim disclaimer, source-compatible output licensing, and presence of the four sign-offs and provenance.",
+  "acceptanceCriteria": [
+    "A documented, repeatable procedure verifies, per deliverable, that its source is allow-listed with translation/derivative permission",
+    "Procedure confirms the required attribution string, non-endorsement notice, and verbatim disclaimer are present and that the output license is source-compatible (never a relicense)",
+    "Procedure fails the deliverable if any of the four sign-offs or provenance is absent",
+    "Produces a recorded pass/fail result referenced from the deliverable's review.yaml"
+  ],
+  "output": "docs/license-check-procedure.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

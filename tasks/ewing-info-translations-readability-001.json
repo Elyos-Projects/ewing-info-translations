@@ -1,0 +1,32 @@
+{
+  "id": "ewing-info-translations-readability-001",
+  "title": "Plain-language + family-comprehension-check protocol (advocate-run, de-identified)",
+  "project": "ewing-info-translations",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma",
+    "readability"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. A respectful, de-identified comprehension-check protocol ensures translations are actually understood by families in crisis without collecting PII.",
+  "objective": "Document an advocate-run, de-identified family-comprehension-check protocol with a target reading level and a feedback loop into revision.",
+  "acceptanceCriteria": [
+    "A documented, advocate-run protocol checks family comprehension with real target-language readers",
+    "Runs aggregate and de-identified — no participant PII stored — and is respectful of a population in crisis",
+    "Defines a target reading level and how comprehension findings feed back into revision",
+    "Protocol validates against the content schema / passes structural checks where applicable"
+  ],
+  "output": "docs/comprehension-check-protocol.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ewing-info-translations-reviewers-001",
+  "title": "Reviewer qualification criteria + onboarding (oncologist, advocate, translator)",
+  "project": "ewing-info-translations",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma",
+    "governance"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. Clear, objective reviewer-qualification and independence rules are what make the dual blocking gate trustworthy and repeatable.",
+  "objective": "Define objective qualification criteria and onboarding for the oncologist, patient advocate, and medical translator roles, including independence, back-translation, the dual gate, version-scoped sign-off, staleness re-sign-off, and conflict resolution.",
+  "acceptanceCriteria": [
+    "Objective criteria for each role: credentialed oncologist (pediatric/sarcoma background preferred; how target-language reading or back-translation working is handled), patient advocate (Ewing-community survivor/parent; comprehension/dignity focus), medical translator (native/near-native + medical-translation competence)",
+    "Defines reviewer independence (drafting human may not sign off), mandatory back-translation QA, the dual blocking gate (oncologist + advocate both required), version-scoped sign-off, staleness re-sign-off, and the disagreement/conflict-resolution rule (reconcile -> oncologist clinical-safety veto / advocate comprehension-dignity veto -> conservative reading wins -> escalate; recorded in review.yaml)",
+    "Establishes the reviewers ledger (credentials + consent + COI/recusal)"
+  ],
+  "output": "docs/reviewer-qualification.md + review/reviewers-ledger.yaml",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

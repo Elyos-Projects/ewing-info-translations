@@ -1,0 +1,32 @@
+{
+  "id": "ewing-info-translations-glossary-001",
+  "title": "Ewing-specific clinical translation glossary (1 language pair)",
+  "project": "ewing-info-translations",
+  "type": "data",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma",
+    "terminology"
+  ],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. A controlled clinical glossary keeps drug names, regimens, fusion nomenclature, and negations exact across translations for one source-target language pair.",
+  "objective": "Build an Ewing-specific clinical translation glossary for one source-target language pair covering drug names, regimens, fusion nomenclature, anatomy, side-effects, units, and preserve-verbatim items.",
+  "acceptanceCriteria": [
+    ">= 40 source->target entries covering drug names, regimen abbreviations (e.g. VDC/IE), fusion nomenclature (e.g. EWSR1::FLI1), anatomy, side-effects, units, and \"preserve verbatim\" items",
+    "Each entry carries notes and transliteration rules where applicable",
+    "Reviewed by a medical translator and an oncologist for the language pair",
+    "File validates against the content schema and passes CI structural checks"
+  ],
+  "output": "glossary/<source>-<target>.yaml",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "Source-compatible (derived from allow-listed sources; attribution + non-endorsement); not a relicense."
+}

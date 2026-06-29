@@ -1,0 +1,32 @@
+{
+  "id": "ewing-info-translations-watcher-001",
+  "title": "Automate source-change/staleness watcher (hash-diff vs. snapshots)",
+  "project": "ewing-info-translations",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma",
+    "tooling"
+  ],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. An automated watcher detects upstream source drift and validUntil expiry so stale clinical content is flagged for re-verification (completes in M1).",
+  "objective": "Automate a watcher that re-fetches allow-listed sources, recomputes snapshot hashes, and flags drift and validUntil expiry for re-verification on a schedule.",
+  "acceptanceCriteria": [
+    "Automated watcher re-fetches allow-listed sources and recomputes snapshotHash",
+    "Flags content drift and validUntil expiry for re-verification",
+    "Integrates with the staleness fail-safe and triggers re-sign-off when content changes",
+    "Runs on a schedule/CI and reports flagged sources"
+  ],
+  "output": "scripts/source-watcher + .github/workflows/staleness-watch.yml",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

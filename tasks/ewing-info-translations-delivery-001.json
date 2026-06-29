@@ -1,0 +1,32 @@
+{
+  "id": "ewing-info-translations-delivery-001",
+  "title": "Package + deliver set; confirm partner adoption + run comprehension check",
+  "project": "ewing-info-translations",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma",
+    "delivery"
+  ],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. This is the first true Definition-of-Shipped event: packaging, written partner adoption, and a started comprehension check.",
+  "objective": "Package the reviewed translation set with full provenance, attribution, and disclaimers, secure written partner adoption for distribution to families, and start the comprehension check.",
+  "acceptanceCriteria": [
+    "Delivered set includes the translation(s), provenance (every assertion sourced), attribution + non-endorsement + verbatim disclaimer, and all four sign-offs; license check green",
+    "Partner confirms adoption for distribution to families in writing (recorded in PR/receipt)",
+    "A comprehension check is scheduled/started",
+    "This is recorded as the first Definition-of-Shipped event"
+  ],
+  "output": "docs/delivery-record.md + /output/<partner>/release/ (packaged set)",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ewing-info-translations-translate-001",
+  "title": "Translate one vetted Ewing factsheet into one target language through the full dual gate",
+  "project": "ewing-info-translations",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma"
+  ],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "translation",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. This is the M0 end-to-end proof: one allow-listed factsheet taken through license-000, glossary, drafting, back-translation, and the oncologist+advocate gate.",
+  "objective": "Translate one allow-listed vetted Ewing factsheet in full into one target language through the complete dual review gate, with full provenance, attribution, disclaimer, and a passing license check.",
+  "acceptanceCriteria": [
+    "license-000 passed before drafting; the source is authoritative and already clinically reviewed upstream",
+    "One allow-listed vetted Ewing factsheet translated in full into one target language, UTF-8 Markdown",
+    "Drug names, regimens, dosing, units, and negations preserved exactly; preserved/clinical terms follow glossary-001; no new assertions added/removed/altered",
+    "Ships provenance.yaml (source id, version, retrieval date, glossary version, translator, back-translation reference, both sign-offs) mapping every clinical assertion to the source",
+    "Ships attribution.txt (attribution + non-endorsement + verbatim disclaimer) and a target-language disclaimer from disclaimer-001",
+    "Agent UNCERTAIN: flags captured into review.yaml as agentFlags; no sign-off while any flag is unresolved",
+    "Full dual gate complete and recorded in review.yaml: (1) medical-translator review, (2) independent back-translation QA diffed against source, (3) credentialed oncologist sign-off, (4) patient-advocate review — each independent of drafting, with COI declaration, version-scoped",
+    "License check (license-001) passed; output license source-compatible, not a relicense"
+  ],
+  "output": "/output/<source-id>.<lang>.md plus provenance.yaml, attribution.txt, and review.yaml",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "Source-compatible per the allow-list source entry (required attribution + non-endorsement + verbatim disclaimer); never a relicense of copyrighted source."
+}

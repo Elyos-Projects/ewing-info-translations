@@ -1,0 +1,32 @@
+{
+  "id": "ewing-info-translations-outcomes-001",
+  "title": "Outcome tracking: post-delivery defect + comprehension + usefulness log",
+  "project": "ewing-info-translations",
+  "type": "data",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma",
+    "outcomes"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. Tracking real post-delivery outcomes — not tasks merged — is how the project measures benefit to families and feeds PLAN success metrics.",
+  "objective": "Maintain a per-delivered-set outcome log capturing adoption, post-delivery critical clinical defects, comprehension results, and partner usefulness feedback feeding the PLAN success metrics.",
+  "acceptanceCriteria": [
+    "A maintained log captures, per delivered set: adoption status, post-delivery critical clinical defects (target 0), family comprehension-check result, and partner usefulness feedback",
+    "The log is de-identified and stores no participant PII",
+    "Findings feed PLAN.md success metrics",
+    "File validates against the content schema and passes CI structural checks"
+  ],
+  "output": "outcomes/outcome-log.yaml",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

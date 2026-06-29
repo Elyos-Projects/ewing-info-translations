@@ -260,6 +260,39 @@ Sized but unscheduled:
 
 ---
 
+## Generated task index
+
+Every milestone row above now has a corresponding schema-valid `tasks/<id>.json` (validated against
+`packages/schema/src/schemas.ts`: all required fields present, valid enums, no additional properties,
+filename == id, no duplicate ids). All tasks are `lane: donated`, `status: open`, `urgent: false`,
+`verifiedNeed: false` (no partner secured), `requestor: "TO BE SECURED"`.
+
+> **Schema note:** the schema `type` enum is `code | research | writing | data | design-spec |
+> maintenance`. The table's `Type: translation` is a *deliverable*, not a schema `type`; translation
+> rows are emitted as `type: writing` with `deliverable: translation` (e.g. `translate-001/002/003`,
+> `scale-001`).
+
+> **Fan-out note (honesty guardrail):** the representative translation/glossary tasks are **not**
+> fanned out per language or per document. PLAN.md (§"target language set" and "priority document
+> list" are *not yet secured*) leaves both dimensions open-ended pending a partner, so expanding them
+> would fabricate beneficiaries/languages/documents. Per-item fan-out of `translate-003` / `scale-001`
+> (per agreed document × agreed language) and `glossary-00x` (per agreed pair) happens **after
+> `partner-001`** confirms the enumerated set in writing.
+
+**M0:** `sources-001` (seed), `review-001`, `disclaimer-001`, `glossary-001`, `license-000`,
+`license-001`, `translate-001`, `tooling-001`, `watcher-001`
+**M1:** `reviewers-001`, `reviewers-002`, `glossary-002`, `license-002`, `readability-001`,
+`translate-002`, `process-001`
+**M2:** `partner-001`, `translate-003`, `delivery-001`
+**M3:** `scale-001`, `rotation-001`, `outcomes-001`, `maint-001`
+
+(23 task files total: 1 pre-existing seed + 22 generated. Rows lacking an explicit acceptance-criteria
+block above — `review-001`, `license-001`, `reviewers-002`, `glossary-002`, `translate-002`,
+`process-001`, `translate-003`, `scale-001`, `rotation-001` — have checkable criteria authored in their
+JSON, derived from the title + PLAN.md.)
+
+---
+
 ## Example task JSON
 
 Schema-valid Task JSON for the first M0 task. `verifiedNeed` is **false** (no partner secured);

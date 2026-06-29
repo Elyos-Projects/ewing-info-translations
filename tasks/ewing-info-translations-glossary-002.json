@@ -1,0 +1,32 @@
+{
+  "id": "ewing-info-translations-glossary-002",
+  "title": "Extend Ewing glossary to a second language pair",
+  "project": "ewing-info-translations",
+  "type": "data",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma",
+    "terminology"
+  ],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. Extending the controlled glossary to a second language pair makes the pipeline repeatable beyond the first pair.",
+  "objective": "Extend the Ewing clinical glossary to a second source-target language pair following the glossary-001 structure and dual-reviewer process.",
+  "acceptanceCriteria": [
+    ">= 40 source->target entries for the second language pair covering drug names, regimen abbreviations (e.g. VDC/IE), fusion nomenclature (e.g. EWSR1::FLI1), anatomy, side-effects, units, and \"preserve verbatim\" items",
+    "Each entry follows the glossary-001 structure with notes/transliteration rules",
+    "Reviewed by a medical translator and an oncologist qualified for the new pair",
+    "File validates against the content schema and passes CI structural checks"
+  ],
+  "output": "glossary/<source>-<target2>.yaml",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "Source-compatible (derived from allow-listed sources; attribution + non-endorsement); not a relicense."
+}
