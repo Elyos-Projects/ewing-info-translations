@@ -1,0 +1,35 @@
+{
+  "id": "ewing-info-translations-sources-001",
+  "title": "Build vetted-source allow-list with license terms and cancer-guardrail status",
+  "project": "ewing-info-translations",
+  "type": "data",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["translation", "oncology", "patient-education", "ewing-sarcoma", "licensing"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. Cancer guardrails are binding: only open-access / aggregate / de-identified sources may be used; controlled-access (dbGaP, EGA, biobanks) and any identifiable patient data are out of scope. Source terms vary widely: NCI/PDQ is generally US public domain but requires attribution plus a non-endorsement notice on translations; COG, CCLG, and ESMO patient materials are typically copyrighted and require written permission to translate. Nothing may be translated until its source is allow-listed with verified terms and guardrail status.",
+  "objective": "Create a structured, per-source allow-list recording each approved authoritative source's license terms, translation/derivative permission, required attribution and non-endorsement notice, and cancer-guardrail status (open-access; no identifiable patient data), so the per-deliverable license gate and the CI structural check can be verified consistently.",
+  "acceptanceCriteria": [
+    "sources/allow-list.yaml lists >= 3 authoritative sources including at least one NCI/PDQ and one of COG, ESMO, or CCLG",
+    "Each entry records: body, name, canonical URL, version/date, retrieval date, license name + URL, snapshot of license/source text, translationPermitted and derivativesPermitted flags, required attribution string, non-endorsement notice, openAccess flag, noIdentifiablePatientData flag, lastVerified, validUntil",
+    "Each entry stores snapshotHash (SHA-256) and a snapshotArchiveUrl where available",
+    "NCI/PDQ entries record public-domain status plus required attribution and non-endorsement notice; COG/CCLG/ESMO entries record that translation requires written permission (status pending-permission until obtained)",
+    "Any controlled-access source, any source containing identifiable patient data, or any with unclear/incompatible terms is marked excluded with a reason",
+    "Each entry has verifiedBy and verifiedDate; the file validates against the content schema and passes CI structural checks"
+  ],
+  "resources": [
+    "C:/Users/jason/AppData/Local/Temp/claude/C--code-elyos/5eca0d44-6b8b-4c30-9696-37a524cb249a/scratchpad/plans/ewing-info-translations/PLAN.md",
+    "C:/code/elyos/planning/ROADMAP.md",
+    "NCI/PDQ reproduction and attribution guidance",
+    "COG, ESMO (sarcoma patient guide), and CCLG patient-material reuse/translation terms",
+    "Sibling source project: ewing-family-guide (preferred clean-license source once shipped)"
+  ],
+  "output": "sources/allow-list.yaml plus a short README documenting the allow-list schema, guardrail flags, and verification process",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}
