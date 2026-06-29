@@ -1,0 +1,32 @@
+{
+  "id": "ewing-info-translations-review-001",
+  "title": "Review checklists + handoff templates (translator, back-translation, oncologist, advocate)",
+  "project": "ewing-info-translations",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma",
+    "review-process"
+  ],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. This task builds the review machinery — the four checklists and handoff templates that make the dual blocking gate auditable before any translation is attempted.",
+  "objective": "Produce the four reviewer checklists (medical translator, independent back-translation QA, credentialed oncologist, patient advocate) and the handoff templates that sequence and record the dual blocking review gate.",
+  "acceptanceCriteria": [
+    "review/ contains four reviewer checklists — medical translator, independent back-translation QA, credentialed oncologist, patient advocate — each with explicit pass/fail items and a conflict-of-interest declaration field",
+    "Handoff templates define the order of the dual blocking gate and how agent UNCERTAIN flags are captured and must be resolved before any sign-off",
+    "Each checklist is version-scoped and records reviewer identity, date, and independence from the drafting human",
+    "Templates validate against the content/review schema and pass CI structural checks"
+  ],
+  "output": "review/checklists/ (translator, back-translation, oncologist, advocate checklists) and review/handoff-templates/",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

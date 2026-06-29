@@ -1,0 +1,31 @@
+{
+  "id": "ewing-info-translations-scale-001",
+  "title": "Translate additional documents across >=2 languages (full dual gate)",
+  "project": "ewing-info-translations",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma"
+  ],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "translation",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. Scaling to multiple documents and languages must hold the same dual gate and license discipline with zero critical clinical defects.",
+  "objective": "Translate additional vetted documents across at least two languages through the complete dual gate, each with full provenance, attribution, disclaimer, and a passing automated license/sign-off gate.",
+  "acceptanceCriteria": [
+    "Additional vetted documents translated across >= 2 languages, each through the complete dual gate",
+    "Each translation ships full provenance, attribution + non-endorsement + verbatim disclaimer, and passes the automated license/sign-off CI gate",
+    "Reviewer panels (oncologist + advocate + translator) confirmed for every scheduled language; no language scheduled without a complete panel",
+    "Zero critical clinical defects target; outputs source-compatible licensed, not relicensed"
+  ],
+  "output": "/output/<lang>/<source-id>.md set plus provenance.yaml, attribution.txt, and review.yaml per document",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "Source-compatible per the allow-list source entry (required attribution + non-endorsement + verbatim disclaimer); never a relicense of copyrighted source."
+}

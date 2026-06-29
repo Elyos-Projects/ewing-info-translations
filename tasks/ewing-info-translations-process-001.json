@@ -1,0 +1,32 @@
+{
+  "id": "ewing-info-translations-process-001",
+  "title": "End-to-end pipeline runbook",
+  "project": "ewing-info-translations",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma",
+    "process"
+  ],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. A single runbook ties the foundation pieces into one repeatable, auditable end-to-end process.",
+  "objective": "Write an end-to-end pipeline runbook covering every step from source selection through delivery, referencing the checklists, license procedure, disclaimer library, CI gates, staleness/withdrawal path, and conflict-resolution rule.",
+  "acceptanceCriteria": [
+    "An end-to-end runbook documents every step from source selection through allow-list/license check, glossary, drafting, back-translation, the dual oncologist+advocate gate, packaging, and delivery",
+    "Runbook references the review checklists, the license-check procedure, and the disclaimer library, and shows where CI gates enforce each requirement",
+    "Includes the staleness/withdrawal path and the conflict-resolution rule",
+    "Validated by walking translate-001 end-to-end against the runbook"
+  ],
+  "output": "docs/pipeline-runbook.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

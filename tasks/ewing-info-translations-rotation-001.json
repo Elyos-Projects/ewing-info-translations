@@ -1,0 +1,32 @@
+{
+  "id": "ewing-info-translations-rotation-001",
+  "title": "Establish reviewer rotation + load balancing (oncologist/advocate/translator pools)",
+  "project": "ewing-info-translations",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "low",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma",
+    "governance"
+  ],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. Sustained quality at scale needs reviewer rotation and load balancing so no language loses its independent panel.",
+  "objective": "Establish a reviewer rotation and load-balancing scheme across the oncologist, advocate, and translator pools that preserves a complete independent panel per active language.",
+  "acceptanceCriteria": [
+    "A documented rotation and load-balancing scheme for the oncologist, advocate, and translator pools",
+    "Defines capacity limits, recusal handling, and how staleness re-sign-off and conflicts are routed",
+    "Ensures every active language retains a complete independent panel under rotation",
+    "Recorded in the reviewers ledger and referenced by the pipeline runbook"
+  ],
+  "output": "docs/reviewer-rotation.md + review/reviewers-ledger.yaml",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

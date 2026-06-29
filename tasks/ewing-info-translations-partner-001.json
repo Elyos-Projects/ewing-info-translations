@@ -1,0 +1,32 @@
+{
+  "id": "ewing-info-translations-partner-001",
+  "title": "Secure first partner; agree target language(s) + priority documents; confirm reviewer panel",
+  "project": "ewing-info-translations",
+  "type": "research",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "translation",
+    "oncology",
+    "patient-education",
+    "ewing-sarcoma",
+    "partnership"
+  ],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "ewing-info-translations translates already-vetted Ewing Sarcoma patient/family education into low-resource languages. This is a HIGH-stakes, patient-facing rare-cancer project: only already-vetted, open-access, de-identified sources may be used, nothing patient-facing ships without the dual blocking review gate (credentialed oncologist + patient advocate) plus a medical translator and independent back-translation QA, and no new clinical advice may be added. No delivery deed has a verified beneficiary until a partner is secured; this task secures that partner and flips verifiedNeed to true for downstream tasks.",
+  "objective": "Secure a named first partner confirmed in writing as requestor, agree the target language(s) and prioritized document list, and confirm a complete reviewer panel for the agreed language.",
+  "acceptanceCriteria": [
+    "Outreach (acting maintainer -> Steward) targets named candidate types (hospital pediatric-oncology/sarcoma units, childhood-cancer/sarcoma orgs, CCI, World Child Cancer, St. Jude Global, SIOP, TWB/CLEAR Global), aiming for >= 3 serious conversations by end of M1",
+    "Pause/decision point: if no partner is secured by end of M1, the maintainer makes an explicit go / pivot / hold decision before further translation work",
+    "A named partner confirmed in writing as requestor; agreed target language(s) (qualifying as low-resource per the PLAN definition, chosen via the prioritization rule); prioritized document list; complete reviewer panel (oncologist + advocate + translator) for the language confirmed",
+    "On completion, related tasks update requestor and verifiedNeed: true"
+  ],
+  "output": "docs/partner-agreement.md + review/reviewers-ledger.yaml (panel confirmation)",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
