@@ -8,9 +8,9 @@ project**: every translation/glossary/disclaimer task is gated behind the **dual
 (credentialed oncologist + patient advocate)** plus a qualified medical translator and back-translation
 QA, with license/guardrail compliance verified. No patient-facing deed ships without all four sign-offs.
 
-## How these tasks map to Elyos
+## How these tasks map to Hee-Lee Oss
 
-Each task becomes an **Elyos Task JSON** validated against `packages/schema/src/schemas.ts`. Field
+Each task becomes an **Hee-Lee Oss Task JSON** validated against `packages/schema/src/schemas.ts`. Field
 mapping:
 
 - **id** — stable slug, e.g. `ewing-info-translations-sources-001` (table column `ID`).
@@ -245,7 +245,7 @@ Sized but unscheduled:
 
 - **(medium) Print / complex-script / RTL delivery formats** — partner-driven layout/typesetting beyond
   plain Markdown.
-- **(medium) Translate the Elyos `ewing-family-guide`** (clean CC-BY source) once it ships — likely the
+- **(medium) Translate the Hee-Lee Oss `ewing-family-guide`** (clean CC-BY source) once it ships — likely the
   highest-throughput, lowest-license-friction work; coordinate roadmaps.
 - **(medium) Survivorship / late-effects translations** — extend to the AYA survivorship surface
   (overlaps `ewing-survivorship-late-effects`), same dual gate.
@@ -325,8 +325,8 @@ enums, no additional properties).
     "Each entry has verifiedBy and verifiedDate; the file validates against the content schema and passes CI structural checks"
   ],
   "resources": [
-    "C:/Users/jason/AppData/Local/Temp/claude/C--code-elyos/5eca0d44-6b8b-4c30-9696-37a524cb249a/scratchpad/plans/ewing-info-translations/PLAN.md",
-    "C:/code/elyos/planning/ROADMAP.md",
+    "C:/Users/jason/AppData/Local/Temp/claude/C--code-hee-lee-oss/5eca0d44-6b8b-4c30-9696-37a524cb249a/scratchpad/plans/ewing-info-translations/PLAN.md",
+    "C:/code/hee-lee-oss/planning/ROADMAP.md",
     "NCI/PDQ reproduction and attribution guidance",
     "COG, ESMO (sarcoma patient guide), and CCLG patient-material reuse/translation terms",
     "Sibling source project: ewing-family-guide (preferred clean-license source once shipped)"

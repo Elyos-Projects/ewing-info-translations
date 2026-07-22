@@ -22,8 +22,8 @@
     "Each entry has verifiedBy and verifiedDate; the file validates against the content schema and passes CI structural checks"
   ],
   "resources": [
-    "C:/Users/jason/AppData/Local/Temp/claude/C--code-elyos/5eca0d44-6b8b-4c30-9696-37a524cb249a/scratchpad/plans/ewing-info-translations/PLAN.md",
-    "C:/code/elyos/planning/ROADMAP.md",
+    "C:/Users/jason/AppData/Local/Temp/claude/C--code-hee-lee-oss/5eca0d44-6b8b-4c30-9696-37a524cb249a/scratchpad/plans/ewing-info-translations/PLAN.md",
+    "C:/code/hee-lee-oss/planning/ROADMAP.md",
     "NCI/PDQ reproduction and attribution guidance",
     "COG, ESMO (sarcoma patient guide), and CCLG patient-material reuse/translation terms",
     "Sibling source project: ewing-family-guide (preferred clean-license source once shipped)"

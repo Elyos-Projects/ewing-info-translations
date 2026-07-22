@@ -1,12 +1,12 @@
 # ewing-info-translations
 
-> `ewing-info-translations` is an Elyos good-deed project that translates **already-vetted, authoritative patient-and-family education about Ewing Sarcoma** — sourced exclusively from credentialed bodie  ·  **Risk tier:** med  ·  **Status:** planning
+> `ewing-info-translations` is a Hee-Lee Oss good-deed project that translates **already-vetted, authoritative patient-and-family education about Ewing Sarcoma** — sourced exclusively from credentialed bodie  ·  **Risk tier:** med  ·  **Status:** planning
 
-`ewing-info-translations` is an Elyos good-deed project that translates **already-vetted, authoritative patient-and-family education about Ewing Sarcoma** — sourced exclusively from credentialed bodies (**NCI/PDQ, COG, ESMO, CCLG**, or the oncologist-and-advocate-reviewed Elyos `ewing-family-guide`) — into **low-resource languages** for which trustworthy, accurate cancer information does not exist. Ewing Sarcoma is a rare, aggressive bone/soft-tissue cancer of children and young adults; the people who need this information are families in crisis, often newly diagnosed, frequently navigating care in a country whose dominant language they do not read well.
+`ewing-info-translations` is a Hee-Lee Oss good-deed project that translates **already-vetted, authoritative patient-and-family education about Ewing Sarcoma** — sourced exclusively from credentialed bodies (**NCI/PDQ, COG, ESMO, CCLG**, or the oncologist-and-advocate-reviewed Hee-Lee Oss `ewing-family-guide`) — into **low-resource languages** for which trustworthy, accurate cancer information does not exist. Ewing Sarcoma is a rare, aggressive bone/soft-tissue cancer of children and young adults; the people who need this information are families in crisis, often newly diagnosed, frequently navigating care in a country whose dominant language they do not read well.
 
 **Definition of shipped:** criteria met **and** medical-translator + back-translation + **oncologist + advocate** sign-offs all recorded **and** license/attribution/non-endorsement/disclaimer verified **and** provenance complete **and** CI green **and** the set is **delivered to and adopted by the requesti
 
-This is an **Elyos** good-deed project. Contributors pull a task, do it with their own coding agent, and open a PR. Platform: https://github.com/jdev1977/elyos
+This is an **Hee-Lee Oss** good-deed project. Contributors pull a task, do it with their own coding agent, and open a PR. Platform: https://github.com/jdev1977/hee-lee-oss
 
 ## Plan
 - [PLAN.md](./PLAN.md) — robust enterprise plan (vision, architecture, roadmap, risks; includes an applied-improvements appendix + review sign-off)
@@ -15,8 +15,8 @@ This is an **Elyos** good-deed project. Contributors pull a task, do it with the
 
 ## Contribute
 ```bash
-elyos browse
-elyos next --repo Elyos-Projects/ewing-info-translations --no-fork
+hee-lee-oss browse
+hee-lee-oss next --repo Hee-Lee-Oss-Projects/ewing-info-translations --no-fork
 ```
 
 ## Licensing & review

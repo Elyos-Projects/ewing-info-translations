@@ -1,6 +1,6 @@
 # Competitive & Improvement Analysis — `ewing-info-translations`
 
-> Scope: Elyos HIGH-risk, patient-facing good-deed project translating vetted Ewing Sarcoma
+> Scope: Hee-Lee Oss HIGH-risk, patient-facing good-deed project translating vetted Ewing Sarcoma
 > patient/family education into low-resource languages. Cancer guardrails + dual blocking review
 > gate apply. Analysis grounded with cited web sources. Date: 2026-06-29.
 

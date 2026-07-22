@@ -12,9 +12,9 @@
 
 ## Executive summary
 
-`ewing-info-translations` is an Elyos good-deed project that translates **already-vetted, authoritative
+`ewing-info-translations` is a Hee-Lee Oss good-deed project that translates **already-vetted, authoritative
 patient-and-family education about Ewing Sarcoma** — sourced exclusively from credentialed bodies
-(**NCI/PDQ, COG, ESMO, CCLG**, or the oncologist-and-advocate-reviewed Elyos `ewing-family-guide`) —
+(**NCI/PDQ, COG, ESMO, CCLG**, or the oncologist-and-advocate-reviewed Hee-Lee Oss `ewing-family-guide`) —
 into **low-resource languages** for which trustworthy, accurate cancer information does not exist.
 Ewing Sarcoma is a rare, aggressive bone/soft-tissue cancer of children and young adults; the people
 who need this information are families in crisis, often newly diagnosed, frequently navigating care
@@ -32,7 +32,7 @@ the advocate alone is sufficient; both sign-offs are mandatory and recorded befo
 "delivered."** This is the central, non-negotiable gate of the entire plan.
 
 The work runs in the **donated lane**: a human runs their own coding agent interactively to draft
-translations and supporting artifacts, then opens PRs; the Elyos CLI only prepares workspaces and
+translations and supporting artifacts, then opens PRs; the Hee-Lee Oss CLI only prepares workspaces and
 opens PRs. The CLI never invokes an agent and never runs headless.
 
 Two further constraints are binding from the first commit:
@@ -190,7 +190,7 @@ already allow-listed and translation-permitted** for that topic. Ties break towa
 reuses existing glossary work.
 
 **In scope**
-- Source **allow-list** of authoritative bodies (NCI/PDQ, COG, ESMO, CCLG, Elyos `ewing-family-guide`)
+- Source **allow-list** of authoritative bodies (NCI/PDQ, COG, ESMO, CCLG, Hee-Lee Oss `ewing-family-guide`)
   with per-source license terms, attribution strings, non-endorsement notices, and cancer-guardrail
   status.
 - Translation of **specific vetted Ewing factsheets/guides** into named target languages, decomposed
@@ -224,7 +224,7 @@ reuses existing glossary work.
 ## Solution approach & architecture
 
 This is primarily a **content/data pipeline** project (deliverables are translations + supporting
-data artifacts) with light tooling, riding existing Elyos donated-lane mechanics (CLI prepares
+data artifacts) with light tooling, riding existing Hee-Lee Oss donated-lane mechanics (CLI prepares
 workspace, human runs agent, PR opened, human/expert review gates "done").
 
 **Pipeline (per document × language) — safety-ordered**
@@ -342,7 +342,7 @@ Only allow-listed sources may be translated; each must have terms **verified and
   terms.
 - **CCLG (Children's Cancer and Leukaemia Group, UK).** Patient information is **copyrighted**;
   translation requires **permission**. Verify per document.
-- **Elyos `ewing-family-guide` (sibling project).** Once shipped, it is **oncologist-and-advocate
+- **Hee-Lee Oss `ewing-family-guide` (sibling project).** Once shipped, it is **oncologist-and-advocate
   reviewed** and intended to carry a **clean, translation-friendly license (CC-BY-4.0)** — the
   **preferred clean-license source** for this project (no third-party permission friction). See
   Dependencies for sequencing.
@@ -447,7 +447,7 @@ resolved. Resolution order: (1) reconcile against the source + glossary, recordi
 and **the advocate holds a comprehension/dignity veto** (cannot override "families will not
 understand this" or "this is harmful in tone"); (3) when in doubt, the **more conservative reading
 wins** and the disputed passage is held back. Escalation goes to a second credentialed reviewer /
-Elyos governance. All recorded in `review.yaml`.
+Hee-Lee Oss governance. All recorded in `review.yaml`.
 
 **Definition of Shipped (project-specific).** A translation set is *shipped* only when: acceptance
 criteria met **and** medical-translator + back-translation + **oncologist + advocate** sign-offs all
@@ -511,7 +511,7 @@ no language proceeds without a complete oncologist + advocate + translator panel
 ## Work breakdown
 
 The itemized, sized backlog lives in **[TASKS.md](./TASKS.md)**, organized by milestones M0–M3 plus a
-Backlog/future section. Each task maps to an Elyos Task JSON (schema in
+Backlog/future section. Each task maps to a Hee-Lee Oss Task JSON (schema in
 `packages/schema/src/schemas.ts`) with id, type, lane, risk tier, deliverable, acceptance criteria,
 and license fields. M0 tasks are partner-independent foundations; M2+ tasks are gated on a secured
 partner and a complete reviewer panel and are marked `verifiedNeed: false` until then. All
@@ -541,17 +541,17 @@ patient-facing tasks (translation/glossary/disclaimer) are `riskTier: high`.
 - **Partner / requestor: TO BE SECURED** — hospital unit / childhood-cancer or sarcoma org defining
   language + document priorities and confirming adoption.
 - **Community / board:** edge cases, output-license-per-source-family decisions, and any guardrail
-  question go through Elyos governance.
+  question go through Hee-Lee Oss governance.
 
 ---
 
 ## Dependencies & integrations
 
-- **Elyos donated lane:** `packages/cli` (workspace prep + PR), `packages/core`, `packages/schema`
+- **Hee-Lee Oss donated lane:** `packages/cli` (workspace prep + PR), `packages/core`, `packages/schema`
   (Task + content schemas). No funded-lane / API-key execution in this project.
 - **Authoritative source bodies:** NCI/PDQ, COG, ESMO, CCLG (read-only retrieval + per-source license
   verification + permission where required).
-- **Sibling Elyos project `ewing-family-guide`:** the **preferred clean-license source** once it
+- **Sibling Hee-Lee Oss project `ewing-family-guide`:** the **preferred clean-license source** once it
   ships (oncologist + advocate reviewed, intended CC-BY-4.0). **Sequencing note:** this project can
   start on authoritative-body sources now, but the cleanest translation throughput comes after
   `ewing-family-guide` ships; coordinate roadmaps.
@@ -655,11 +655,11 @@ distribute.
 
 ## References
 
-- `C:\code\elyos\CLAUDE.md` — Elyos work rules, lanes, quality bar, refusal guardrails.
-- `C:\code\elyos\docs\good-deed-definition.md` — good-deed criteria and risk tiers.
-- `C:\code\elyos\packages\schema\src\schemas.ts` — Task JSON schema.
-- `C:\code\elyos\planning\ROADMAP.md` — portfolio + Track 8 cancer guardrails.
-- Sibling Elyos plans for house style: `planning/projects/vital-info-translations/{PLAN,TASKS}.md`
+- `C:\code\hee-lee-oss\CLAUDE.md` — Hee-Lee Oss work rules, lanes, quality bar, refusal guardrails.
+- `C:\code\hee-lee-oss\docs\good-deed-definition.md` — good-deed criteria and risk tiers.
+- `C:\code\hee-lee-oss\packages\schema\src\schemas.ts` — Task JSON schema.
+- `C:\code\hee-lee-oss\planning\ROADMAP.md` — portfolio + Track 8 cancer guardrails.
+- Sibling Hee-Lee Oss plans for house style: `planning/projects/vital-info-translations/{PLAN,TASKS}.md`
   (translation pipeline) and `planning/projects/public-official-guide/{PLAN,TASKS}.md` (HIGH-tier
   expert-gating).
 - Sibling source project: `ewing-family-guide` (preferred clean-license source once shipped).
