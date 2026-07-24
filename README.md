@@ -6,7 +6,7 @@
 
 **Definition of shipped:** criteria met **and** medical-translator + back-translation + **oncologist + advocate** sign-offs all recorded **and** license/attribution/non-endorsement/disclaimer verified **and** provenance complete **and** CI green **and** the set is **delivered to and adopted by the requesti
 
-This is an **Hee-Lee Oss** good-deed project. Contributors pull a task, do it with their own coding agent, and open a PR. Platform: https://github.com/jdev1977/hee-lee-oss
+This is a **Hee-Lee Oss** good-deed project. Contributors pull a task, do it with their own coding agent, and open a PR. Get started: https://github.com/Hee-Lee-Oss-Projects/hee-lee-oss-downloads
 
 ## Plan
 - [PLAN.md](./PLAN.md) — robust enterprise plan (vision, architecture, roadmap, risks; includes an applied-improvements appendix + review sign-off)
